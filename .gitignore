@@ -1,0 +1,11 @@
+build/
+*.user
+*.autosave
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+debug/
+release/
+server.log
