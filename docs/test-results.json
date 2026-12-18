@@ -1,0 +1,60 @@
+{
+  "time": "2026-12-18 19:24:15",
+  "port": 60767,
+  "server_exe": "E:\\FishWorkspace\\qt\\zuoye4\\chatroom\\build\\dev\\chatserver\\debug\\chatserver.exe",
+  "log_file": "E:\\FishWorkspace\\qt\\zuoye4\\chatroom\\logs\\test_server.log",
+  "passed": 10,
+  "total": 10,
+  "results": [
+    {
+      "name": "服务器启动",
+      "ok": true,
+      "detail": "端口 60767，日志 E:\\FishWorkspace\\qt\\zuoye4\\chatroom\\logs\\test_server.log"
+    },
+    {
+      "name": "3 个客户端同时在线且用户列表一致",
+      "ok": true,
+      "detail": "alice / bob / carol"
+    },
+    {
+      "name": "广播消息三人各收到一次，不重复不遗漏",
+      "ok": true,
+      "detail": "客户端伪造的 sender 被服务器覆盖为 alice；重复计数={'alice': 0, 'bob': 0, 'carol': 0}"
+    },
+    {
+      "name": "私聊经服务器中转，仅发送方与接收方可见",
+      "ok": true,
+      "detail": "carol 未收到；目标不在线返回 error：私聊对象“nobody”不在线"
+    },
+    {
+      "name": "连续快速发送 100 条，广播不重复不遗漏",
+      "ok": true,
+      "detail": "alice=100/100，bob=100/100，carol=100/100"
+    },
+    {
+      "name": "客户端主动退出后其余用户列表同步",
+      "ok": true,
+      "detail": "carol 退出，alice/bob 的列表变为 2 人"
+    },
+    {
+      "name": "客户端异常断开（RST）后服务器稳定且用户列表一致",
+      "ok": true,
+      "detail": "frank 被移除，alice/bob 继续通信"
+    },
+    {
+      "name": "重复昵称被拒绝、非法 JSON 有提示且不影响后续通信",
+      "ok": true,
+      "detail": "重复昵称：昵称“alice”已被占用，请更换昵称；非法 JSON：JSON 解析失败：illegal value"
+    },
+    {
+      "name": "服务器关闭后客户端感知断开，重启后可重新登录通信",
+      "ok": true,
+      "detail": "旧连接收到断开；服务器日志含“服务器已停止”；重启后 grace 登录成功"
+    },
+    {
+      "name": "服务器日志记录了连接、JSON、广播、私聊、退出与停止",
+      "ok": true,
+      "detail": "日志 48609 字节，检查 13 个关键字"
+    }
+  ]
+}

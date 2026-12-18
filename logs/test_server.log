@@ -1,0 +1,607 @@
+[19:24:04.251] 日志文件：E:\FishWorkspace\qt\zuoye4\chatroom\logs\test_server.log
+[19:24:04.795] 服务器已启动，正在监听端口 60767
+[19:24:04.795] 等待客户端连接...
+[19:24:05.015] 新的用户连接上了（会话 #1）
+[19:24:05.016] 新的用户连接上了（会话 #2）
+[19:24:05.017] [会话 #2] JSON received {"type": "login", "username": "alice"}
+[19:24:05.018] 会话 #1 已结束（连接已断开（The remote host closed the connection））
+[19:24:05.018] 用户 alice 登录成功（会话 #2）
+[19:24:05.018] broadcast received (type=newuser, username=alice)
+[19:24:05.019] broadcast received (type=userlist)
+[19:24:05.019] Sending to alice - {"type":"userlist","userlist":["alice"]}
+[19:24:05.159] 新的用户连接上了（会话 #3）
+[19:24:05.161] [会话 #3] JSON received {"type": "login", "username": "bob"}
+[19:24:05.161] 用户 bob 登录成功（会话 #3）
+[19:24:05.162] broadcast received (type=newuser, username=bob)
+[19:24:05.162] Sending to alice - {"type":"newuser","username":"bob"}
+[19:24:05.162] broadcast received (type=userlist)
+[19:24:05.162] Sending to alice - {"type":"userlist","userlist":["alice","bob"]}
+[19:24:05.162] Sending to bob - {"type":"userlist","userlist":["alice","bob"]}
+[19:24:05.409] 新的用户连接上了（会话 #4）
+[19:24:05.411] [会话 #4] JSON received {"type": "login", "username": "carol"}
+[19:24:05.411] 用户 carol 登录成功（会话 #4）
+[19:24:05.411] broadcast received (type=newuser, username=carol)
+[19:24:05.411] Sending to alice - {"type":"newuser","username":"carol"}
+[19:24:05.411] Sending to bob - {"type":"newuser","username":"carol"}
+[19:24:05.411] broadcast received (type=userlist)
+[19:24:05.411] Sending to alice - {"type":"userlist","userlist":["alice","bob","carol"]}
+[19:24:05.411] Sending to bob - {"type":"userlist","userlist":["alice","bob","carol"]}
+[19:24:05.412] Sending to carol - {"type":"userlist","userlist":["alice","bob","carol"]}
+[19:24:05.768] [alice] JSON received {"type": "message", "sender": "冒充者", "text": "大家好，我是 alice"}
+[19:24:05.768] broadcast received (type=message, sender=alice)
+[19:24:05.768] Sending to alice - {"sender":"alice","text":"大家好，我是 alice","type":"message"}
+[19:24:05.768] Sending to bob - {"sender":"alice","text":"大家好，我是 alice","type":"message"}
+[19:24:05.769] Sending to carol - {"sender":"alice","text":"大家好，我是 alice","type":"message"}
+[19:24:07.760] [alice] JSON received {"type": "private", "receiver": "bob", "text": "只有 bob 能看到的密语"}
+[19:24:07.762] private message received：alice -> bob
+[19:24:07.762] Sending to bob - {"receiver":"bob","sender":"alice","text":"只有 bob 能看到的密语","type":"private"}
+[19:24:07.762] Sending to alice - {"receiver":"bob","sender":"alice","text":"只有 bob 能看到的密语","type":"private"}
+[19:24:08.536] [alice] JSON received {"type": "private", "receiver": "nobody", "text": "这条发不出去"}
+[19:24:08.536] Sending to alice - {"message":"私聊对象“nobody”不在线","type":"error"}
+[19:24:09.328] [alice] JSON received {"type": "message", "text": "rapid-000"}
+[19:24:09.328] [alice] JSON received {"type": "message", "text": "rapid-001"}
+[19:24:09.329] [alice] JSON received {"type": "message", "text": "rapid-002"}
+[19:24:09.329] [alice] JSON received {"type": "message", "text": "rapid-003"}
+[19:24:09.329] [alice] JSON received {"type": "message", "text": "rapid-004"}
+[19:24:09.329] [alice] JSON received {"type": "message", "text": "rapid-005"}
+[19:24:09.329] [alice] JSON received {"type": "message", "text": "rapid-006"}
+[19:24:09.329] [alice] JSON received {"type": "message", "text": "rapid-007"}
+[19:24:09.330] [alice] JSON received {"type": "message", "text": "rapid-008"}
+[19:24:09.330] [alice] JSON received {"type": "message", "text": "rapid-009"}
+[19:24:09.330] [alice] JSON received {"type": "message", "text": "rapid-010"}
+[19:24:09.330] [alice] JSON received {"type": "message", "text": "rapid-011"}
+[19:24:09.330] [alice] JSON received {"type": "message", "text": "rapid-012"}
+[19:24:09.330] [alice] JSON received {"type": "message", "text": "rapid-013"}
+[19:24:09.330] [alice] JSON received {"type": "message", "text": "rapid-014"}
+[19:24:09.331] [alice] JSON received {"type": "message", "text": "rapid-015"}
+[19:24:09.331] [alice] JSON received {"type": "message", "text": "rapid-016"}
+[19:24:09.331] [alice] JSON received {"type": "message", "text": "rapid-017"}
+[19:24:09.331] [alice] JSON received {"type": "message", "text": "rapid-018"}
+[19:24:09.331] [alice] JSON received {"type": "message", "text": "rapid-019"}
+[19:24:09.331] [alice] JSON received {"type": "message", "text": "rapid-020"}
+[19:24:09.331] [alice] JSON received {"type": "message", "text": "rapid-021"}
+[19:24:09.332] [alice] JSON received {"type": "message", "text": "rapid-022"}
+[19:24:09.332] [alice] JSON received {"type": "message", "text": "rapid-023"}
+[19:24:09.332] [alice] JSON received {"type": "message", "text": "rapid-024"}
+[19:24:09.332] [alice] JSON received {"type": "message", "text": "rapid-025"}
+[19:24:09.332] broadcast received (type=message, sender=alice)
+[19:24:09.332] Sending to alice - {"sender":"alice","text":"rapid-000","type":"message"}
+[19:24:09.333] Sending to bob - {"sender":"alice","text":"rapid-000","type":"message"}
+[19:24:09.333] Sending to carol - {"sender":"alice","text":"rapid-000","type":"message"}
+[19:24:09.333] [alice] JSON received {"type": "message", "text": "rapid-026"}
+[19:24:09.333] [alice] JSON received {"type": "message", "text": "rapid-027"}
+[19:24:09.333] [alice] JSON received {"type": "message", "text": "rapid-028"}
+[19:24:09.333] [alice] JSON received {"type": "message", "text": "rapid-029"}
+[19:24:09.334] [alice] JSON received {"type": "message", "text": "rapid-030"}
+[19:24:09.334] [alice] JSON received {"type": "message", "text": "rapid-031"}
+[19:24:09.334] broadcast received (type=message, sender=alice)
+[19:24:09.334] Sending to alice - {"sender":"alice","text":"rapid-001","type":"message"}
+[19:24:09.334] Sending to bob - {"sender":"alice","text":"rapid-001","type":"message"}
+[19:24:09.334] Sending to carol - {"sender":"alice","text":"rapid-001","type":"message"}
+[19:24:09.334] [alice] JSON received {"type": "message", "text": "rapid-032"}
+[19:24:09.335] [alice] JSON received {"type": "message", "text": "rapid-033"}
+[19:24:09.335] [alice] JSON received {"type": "message", "text": "rapid-034"}
+[19:24:09.335] broadcast received (type=message, sender=alice)
+[19:24:09.335] Sending to alice - {"sender":"alice","text":"rapid-002","type":"message"}
+[19:24:09.335] Sending to bob - {"sender":"alice","text":"rapid-002","type":"message"}
+[19:24:09.335] Sending to carol - {"sender":"alice","text":"rapid-002","type":"message"}
+[19:24:09.336] [alice] JSON received {"type": "message", "text": "rapid-035"}
+[19:24:09.336] [alice] JSON received {"type": "message", "text": "rapid-036"}
+[19:24:09.336] [alice] JSON received {"type": "message", "text": "rapid-037"}
+[19:24:09.336] [alice] JSON received {"type": "message", "text": "rapid-038"}
+[19:24:09.336] broadcast received (type=message, sender=alice)
+[19:24:09.336] Sending to alice - {"sender":"alice","text":"rapid-003","type":"message"}
+[19:24:09.336] Sending to bob - {"sender":"alice","text":"rapid-003","type":"message"}
+[19:24:09.337] Sending to carol - {"sender":"alice","text":"rapid-003","type":"message"}
+[19:24:09.337] [alice] JSON received {"type": "message", "text": "rapid-039"}
+[19:24:09.337] [alice] JSON received {"type": "message", "text": "rapid-040"}
+[19:24:09.337] [alice] JSON received {"type": "message", "text": "rapid-041"}
+[19:24:09.337] broadcast received (type=message, sender=alice)
+[19:24:09.337] Sending to alice - {"sender":"alice","text":"rapid-004","type":"message"}
+[19:24:09.338] Sending to bob - {"sender":"alice","text":"rapid-004","type":"message"}
+[19:24:09.338] Sending to carol - {"sender":"alice","text":"rapid-004","type":"message"}
+[19:24:09.338] [alice] JSON received {"type": "message", "text": "rapid-042"}
+[19:24:09.338] [alice] JSON received {"type": "message", "text": "rapid-043"}
+[19:24:09.338] [alice] JSON received {"type": "message", "text": "rapid-044"}
+[19:24:09.338] [alice] JSON received {"type": "message", "text": "rapid-045"}
+[19:24:09.339] broadcast received (type=message, sender=alice)
+[19:24:09.339] Sending to alice - {"sender":"alice","text":"rapid-005","type":"message"}
+[19:24:09.339] Sending to bob - {"sender":"alice","text":"rapid-005","type":"message"}
+[19:24:09.339] Sending to carol - {"sender":"alice","text":"rapid-005","type":"message"}
+[19:24:09.339] [alice] JSON received {"type": "message", "text": "rapid-046"}
+[19:24:09.339] [alice] JSON received {"type": "message", "text": "rapid-047"}
+[19:24:09.340] [alice] JSON received {"type": "message", "text": "rapid-048"}
+[19:24:09.340] [alice] JSON received {"type": "message", "text": "rapid-049"}
+[19:24:09.340] broadcast received (type=message, sender=alice)
+[19:24:09.340] Sending to alice - {"sender":"alice","text":"rapid-006","type":"message"}
+[19:24:09.340] Sending to bob - {"sender":"alice","text":"rapid-006","type":"message"}
+[19:24:09.341] Sending to carol - {"sender":"alice","text":"rapid-006","type":"message"}
+[19:24:09.344] [alice] JSON received {"type": "message", "text": "rapid-050"}
+[19:24:09.345] [alice] JSON received {"type": "message", "text": "rapid-051"}
+[19:24:09.345] [alice] JSON received {"type": "message", "text": "rapid-052"}
+[19:24:09.346] [alice] JSON received {"type": "message", "text": "rapid-053"}
+[19:24:09.346] broadcast received (type=message, sender=alice)
+[19:24:09.346] Sending to alice - {"sender":"alice","text":"rapid-007","type":"message"}
+[19:24:09.346] Sending to bob - {"sender":"alice","text":"rapid-007","type":"message"}
+[19:24:09.346] Sending to carol - {"sender":"alice","text":"rapid-007","type":"message"}
+[19:24:09.348] [alice] JSON received {"type": "message", "text": "rapid-054"}
+[19:24:09.348] [alice] JSON received {"type": "message", "text": "rapid-055"}
+[19:24:09.348] [alice] JSON received {"type": "message", "text": "rapid-056"}
+[19:24:09.348] [alice] JSON received {"type": "message", "text": "rapid-057"}
+[19:24:09.349] broadcast received (type=message, sender=alice)
+[19:24:09.349] Sending to alice - {"sender":"alice","text":"rapid-008","type":"message"}
+[19:24:09.349] Sending to bob - {"sender":"alice","text":"rapid-008","type":"message"}
+[19:24:09.349] Sending to carol - {"sender":"alice","text":"rapid-008","type":"message"}
+[19:24:09.350] [alice] JSON received {"type": "message", "text": "rapid-058"}
+[19:24:09.350] [alice] JSON received {"type": "message", "text": "rapid-059"}
+[19:24:09.350] [alice] JSON received {"type": "message", "text": "rapid-060"}
+[19:24:09.350] broadcast received (type=message, sender=alice)
+[19:24:09.350] Sending to alice - {"sender":"alice","text":"rapid-009","type":"message"}
+[19:24:09.350] Sending to bob - {"sender":"alice","text":"rapid-009","type":"message"}
+[19:24:09.350] Sending to carol - {"sender":"alice","text":"rapid-009","type":"message"}
+[19:24:09.351] [alice] JSON received {"type": "message", "text": "rapid-061"}
+[19:24:09.351] [alice] JSON received {"type": "message", "text": "rapid-062"}
+[19:24:09.351] [alice] JSON received {"type": "message", "text": "rapid-063"}
+[19:24:09.351] broadcast received (type=message, sender=alice)
+[19:24:09.351] Sending to alice - {"sender":"alice","text":"rapid-010","type":"message"}
+[19:24:09.351] Sending to bob - {"sender":"alice","text":"rapid-010","type":"message"}
+[19:24:09.351] Sending to carol - {"sender":"alice","text":"rapid-010","type":"message"}
+[19:24:09.352] [alice] JSON received {"type": "message", "text": "rapid-064"}
+[19:24:09.352] [alice] JSON received {"type": "message", "text": "rapid-065"}
+[19:24:09.352] [alice] JSON received {"type": "message", "text": "rapid-066"}
+[19:24:09.352] [alice] JSON received {"type": "message", "text": "rapid-067"}
+[19:24:09.352] broadcast received (type=message, sender=alice)
+[19:24:09.352] Sending to alice - {"sender":"alice","text":"rapid-011","type":"message"}
+[19:24:09.352] Sending to bob - {"sender":"alice","text":"rapid-011","type":"message"}
+[19:24:09.352] Sending to carol - {"sender":"alice","text":"rapid-011","type":"message"}
+[19:24:09.352] [alice] JSON received {"type": "message", "text": "rapid-068"}
+[19:24:09.353] [alice] JSON received {"type": "message", "text": "rapid-069"}
+[19:24:09.353] [alice] JSON received {"type": "message", "text": "rapid-070"}
+[19:24:09.353] [alice] JSON received {"type": "message", "text": "rapid-071"}
+[19:24:09.353] [alice] JSON received {"type": "message", "text": "rapid-072"}
+[19:24:09.353] broadcast received (type=message, sender=alice)
+[19:24:09.353] Sending to alice - {"sender":"alice","text":"rapid-012","type":"message"}
+[19:24:09.353] Sending to bob - {"sender":"alice","text":"rapid-012","type":"message"}
+[19:24:09.353] Sending to carol - {"sender":"alice","text":"rapid-012","type":"message"}
+[19:24:09.354] [alice] JSON received {"type": "message", "text": "rapid-073"}
+[19:24:09.354] [alice] JSON received {"type": "message", "text": "rapid-074"}
+[19:24:09.354] [alice] JSON received {"type": "message", "text": "rapid-075"}
+[19:24:09.355] [alice] JSON received {"type": "message", "text": "rapid-076"}
+[19:24:09.355] broadcast received (type=message, sender=alice)
+[19:24:09.355] Sending to alice - {"sender":"alice","text":"rapid-013","type":"message"}
+[19:24:09.355] Sending to bob - {"sender":"alice","text":"rapid-013","type":"message"}
+[19:24:09.355] Sending to carol - {"sender":"alice","text":"rapid-013","type":"message"}
+[19:24:09.355] [alice] JSON received {"type": "message", "text": "rapid-077"}
+[19:24:09.355] [alice] JSON received {"type": "message", "text": "rapid-078"}
+[19:24:09.355] [alice] JSON received {"type": "message", "text": "rapid-079"}
+[19:24:09.355] [alice] JSON received {"type": "message", "text": "rapid-080"}
+[19:24:09.355] broadcast received (type=message, sender=alice)
+[19:24:09.356] Sending to alice - {"sender":"alice","text":"rapid-014","type":"message"}
+[19:24:09.356] Sending to bob - {"sender":"alice","text":"rapid-014","type":"message"}
+[19:24:09.356] Sending to carol - {"sender":"alice","text":"rapid-014","type":"message"}
+[19:24:09.356] [alice] JSON received {"type": "message", "text": "rapid-081"}
+[19:24:09.356] [alice] JSON received {"type": "message", "text": "rapid-082"}
+[19:24:09.356] [alice] JSON received {"type": "message", "text": "rapid-083"}
+[19:24:09.356] broadcast received (type=message, sender=alice)
+[19:24:09.357] Sending to alice - {"sender":"alice","text":"rapid-015","type":"message"}
+[19:24:09.357] Sending to bob - {"sender":"alice","text":"rapid-015","type":"message"}
+[19:24:09.357] Sending to carol - {"sender":"alice","text":"rapid-015","type":"message"}
+[19:24:09.357] [alice] JSON received {"type": "message", "text": "rapid-084"}
+[19:24:09.357] [alice] JSON received {"type": "message", "text": "rapid-085"}
+[19:24:09.357] [alice] JSON received {"type": "message", "text": "rapid-086"}
+[19:24:09.357] [alice] JSON received {"type": "message", "text": "rapid-087"}
+[19:24:09.358] broadcast received (type=message, sender=alice)
+[19:24:09.358] Sending to alice - {"sender":"alice","text":"rapid-016","type":"message"}
+[19:24:09.358] Sending to bob - {"sender":"alice","text":"rapid-016","type":"message"}
+[19:24:09.358] Sending to carol - {"sender":"alice","text":"rapid-016","type":"message"}
+[19:24:09.358] [alice] JSON received {"type": "message", "text": "rapid-088"}
+[19:24:09.358] [alice] JSON received {"type": "message", "text": "rapid-089"}
+[19:24:09.359] [alice] JSON received {"type": "message", "text": "rapid-090"}
+[19:24:09.359] [alice] JSON received {"type": "message", "text": "rapid-091"}
+[19:24:09.359] broadcast received (type=message, sender=alice)
+[19:24:09.359] Sending to alice - {"sender":"alice","text":"rapid-017","type":"message"}
+[19:24:09.359] Sending to bob - {"sender":"alice","text":"rapid-017","type":"message"}
+[19:24:09.359] Sending to carol - {"sender":"alice","text":"rapid-017","type":"message"}
+[19:24:09.360] [alice] JSON received {"type": "message", "text": "rapid-092"}
+[19:24:09.360] [alice] JSON received {"type": "message", "text": "rapid-093"}
+[19:24:09.360] [alice] JSON received {"type": "message", "text": "rapid-094"}
+[19:24:09.360] [alice] JSON received {"type": "message", "text": "rapid-095"}
+[19:24:09.360] broadcast received (type=message, sender=alice)
+[19:24:09.361] Sending to alice - {"sender":"alice","text":"rapid-018","type":"message"}
+[19:24:09.361] Sending to bob - {"sender":"alice","text":"rapid-018","type":"message"}
+[19:24:09.361] Sending to carol - {"sender":"alice","text":"rapid-018","type":"message"}
+[19:24:09.361] [alice] JSON received {"type": "message", "text": "rapid-096"}
+[19:24:09.361] [alice] JSON received {"type": "message", "text": "rapid-097"}
+[19:24:09.361] [alice] JSON received {"type": "message", "text": "rapid-098"}
+[19:24:09.362] [alice] JSON received {"type": "message", "text": "rapid-099"}
+[19:24:09.362] broadcast received (type=message, sender=alice)
+[19:24:09.362] Sending to alice - {"sender":"alice","text":"rapid-019","type":"message"}
+[19:24:09.362] Sending to bob - {"sender":"alice","text":"rapid-019","type":"message"}
+[19:24:09.362] Sending to carol - {"sender":"alice","text":"rapid-019","type":"message"}
+[19:24:09.362] broadcast received (type=message, sender=alice)
+[19:24:09.362] Sending to alice - {"sender":"alice","text":"rapid-020","type":"message"}
+[19:24:09.362] Sending to bob - {"sender":"alice","text":"rapid-020","type":"message"}
+[19:24:09.364] Sending to carol - {"sender":"alice","text":"rapid-020","type":"message"}
+[19:24:09.364] broadcast received (type=message, sender=alice)
+[19:24:09.364] Sending to alice - {"sender":"alice","text":"rapid-021","type":"message"}
+[19:24:09.364] Sending to bob - {"sender":"alice","text":"rapid-021","type":"message"}
+[19:24:09.364] Sending to carol - {"sender":"alice","text":"rapid-021","type":"message"}
+[19:24:09.364] broadcast received (type=message, sender=alice)
+[19:24:09.365] Sending to alice - {"sender":"alice","text":"rapid-022","type":"message"}
+[19:24:09.365] Sending to bob - {"sender":"alice","text":"rapid-022","type":"message"}
+[19:24:09.365] Sending to carol - {"sender":"alice","text":"rapid-022","type":"message"}
+[19:24:09.365] broadcast received (type=message, sender=alice)
+[19:24:09.365] Sending to alice - {"sender":"alice","text":"rapid-023","type":"message"}
+[19:24:09.366] Sending to bob - {"sender":"alice","text":"rapid-023","type":"message"}
+[19:24:09.366] Sending to carol - {"sender":"alice","text":"rapid-023","type":"message"}
+[19:24:09.366] broadcast received (type=message, sender=alice)
+[19:24:09.366] Sending to alice - {"sender":"alice","text":"rapid-024","type":"message"}
+[19:24:09.366] Sending to bob - {"sender":"alice","text":"rapid-024","type":"message"}
+[19:24:09.366] Sending to carol - {"sender":"alice","text":"rapid-024","type":"message"}
+[19:24:09.367] broadcast received (type=message, sender=alice)
+[19:24:09.367] Sending to alice - {"sender":"alice","text":"rapid-025","type":"message"}
+[19:24:09.367] Sending to bob - {"sender":"alice","text":"rapid-025","type":"message"}
+[19:24:09.367] Sending to carol - {"sender":"alice","text":"rapid-025","type":"message"}
+[19:24:09.367] broadcast received (type=message, sender=alice)
+[19:24:09.368] Sending to alice - {"sender":"alice","text":"rapid-026","type":"message"}
+[19:24:09.368] Sending to bob - {"sender":"alice","text":"rapid-026","type":"message"}
+[19:24:09.368] Sending to carol - {"sender":"alice","text":"rapid-026","type":"message"}
+[19:24:09.368] broadcast received (type=message, sender=alice)
+[19:24:09.368] Sending to alice - {"sender":"alice","text":"rapid-027","type":"message"}
+[19:24:09.368] Sending to bob - {"sender":"alice","text":"rapid-027","type":"message"}
+[19:24:09.369] Sending to carol - {"sender":"alice","text":"rapid-027","type":"message"}
+[19:24:09.369] broadcast received (type=message, sender=alice)
+[19:24:09.369] Sending to alice - {"sender":"alice","text":"rapid-028","type":"message"}
+[19:24:09.369] Sending to bob - {"sender":"alice","text":"rapid-028","type":"message"}
+[19:24:09.369] Sending to carol - {"sender":"alice","text":"rapid-028","type":"message"}
+[19:24:09.370] broadcast received (type=message, sender=alice)
+[19:24:09.370] Sending to alice - {"sender":"alice","text":"rapid-029","type":"message"}
+[19:24:09.370] Sending to bob - {"sender":"alice","text":"rapid-029","type":"message"}
+[19:24:09.370] Sending to carol - {"sender":"alice","text":"rapid-029","type":"message"}
+[19:24:09.370] broadcast received (type=message, sender=alice)
+[19:24:09.371] Sending to alice - {"sender":"alice","text":"rapid-030","type":"message"}
+[19:24:09.371] Sending to bob - {"sender":"alice","text":"rapid-030","type":"message"}
+[19:24:09.371] Sending to carol - {"sender":"alice","text":"rapid-030","type":"message"}
+[19:24:09.371] broadcast received (type=message, sender=alice)
+[19:24:09.371] Sending to alice - {"sender":"alice","text":"rapid-031","type":"message"}
+[19:24:09.371] Sending to bob - {"sender":"alice","text":"rapid-031","type":"message"}
+[19:24:09.371] Sending to carol - {"sender":"alice","text":"rapid-031","type":"message"}
+[19:24:09.372] broadcast received (type=message, sender=alice)
+[19:24:09.372] Sending to alice - {"sender":"alice","text":"rapid-032","type":"message"}
+[19:24:09.372] Sending to bob - {"sender":"alice","text":"rapid-032","type":"message"}
+[19:24:09.372] Sending to carol - {"sender":"alice","text":"rapid-032","type":"message"}
+[19:24:09.372] broadcast received (type=message, sender=alice)
+[19:24:09.372] Sending to alice - {"sender":"alice","text":"rapid-033","type":"message"}
+[19:24:09.372] Sending to bob - {"sender":"alice","text":"rapid-033","type":"message"}
+[19:24:09.372] Sending to carol - {"sender":"alice","text":"rapid-033","type":"message"}
+[19:24:09.372] broadcast received (type=message, sender=alice)
+[19:24:09.372] Sending to alice - {"sender":"alice","text":"rapid-034","type":"message"}
+[19:24:09.373] Sending to bob - {"sender":"alice","text":"rapid-034","type":"message"}
+[19:24:09.373] Sending to carol - {"sender":"alice","text":"rapid-034","type":"message"}
+[19:24:09.373] broadcast received (type=message, sender=alice)
+[19:24:09.373] Sending to alice - {"sender":"alice","text":"rapid-035","type":"message"}
+[19:24:09.373] Sending to bob - {"sender":"alice","text":"rapid-035","type":"message"}
+[19:24:09.373] Sending to carol - {"sender":"alice","text":"rapid-035","type":"message"}
+[19:24:09.373] broadcast received (type=message, sender=alice)
+[19:24:09.374] Sending to alice - {"sender":"alice","text":"rapid-036","type":"message"}
+[19:24:09.374] Sending to bob - {"sender":"alice","text":"rapid-036","type":"message"}
+[19:24:09.374] Sending to carol - {"sender":"alice","text":"rapid-036","type":"message"}
+[19:24:09.374] broadcast received (type=message, sender=alice)
+[19:24:09.374] Sending to alice - {"sender":"alice","text":"rapid-037","type":"message"}
+[19:24:09.374] Sending to bob - {"sender":"alice","text":"rapid-037","type":"message"}
+[19:24:09.374] Sending to carol - {"sender":"alice","text":"rapid-037","type":"message"}
+[19:24:09.376] broadcast received (type=message, sender=alice)
+[19:24:09.376] Sending to alice - {"sender":"alice","text":"rapid-038","type":"message"}
+[19:24:09.376] Sending to bob - {"sender":"alice","text":"rapid-038","type":"message"}
+[19:24:09.376] Sending to carol - {"sender":"alice","text":"rapid-038","type":"message"}
+[19:24:09.376] broadcast received (type=message, sender=alice)
+[19:24:09.376] Sending to alice - {"sender":"alice","text":"rapid-039","type":"message"}
+[19:24:09.376] Sending to bob - {"sender":"alice","text":"rapid-039","type":"message"}
+[19:24:09.377] Sending to carol - {"sender":"alice","text":"rapid-039","type":"message"}
+[19:24:09.377] broadcast received (type=message, sender=alice)
+[19:24:09.377] Sending to alice - {"sender":"alice","text":"rapid-040","type":"message"}
+[19:24:09.377] Sending to bob - {"sender":"alice","text":"rapid-040","type":"message"}
+[19:24:09.377] Sending to carol - {"sender":"alice","text":"rapid-040","type":"message"}
+[19:24:09.377] broadcast received (type=message, sender=alice)
+[19:24:09.377] Sending to alice - {"sender":"alice","text":"rapid-041","type":"message"}
+[19:24:09.378] Sending to bob - {"sender":"alice","text":"rapid-041","type":"message"}
+[19:24:09.378] Sending to carol - {"sender":"alice","text":"rapid-041","type":"message"}
+[19:24:09.378] broadcast received (type=message, sender=alice)
+[19:24:09.378] Sending to alice - {"sender":"alice","text":"rapid-042","type":"message"}
+[19:24:09.378] Sending to bob - {"sender":"alice","text":"rapid-042","type":"message"}
+[19:24:09.378] Sending to carol - {"sender":"alice","text":"rapid-042","type":"message"}
+[19:24:09.378] broadcast received (type=message, sender=alice)
+[19:24:09.379] Sending to alice - {"sender":"alice","text":"rapid-043","type":"message"}
+[19:24:09.379] Sending to bob - {"sender":"alice","text":"rapid-043","type":"message"}
+[19:24:09.379] Sending to carol - {"sender":"alice","text":"rapid-043","type":"message"}
+[19:24:09.379] broadcast received (type=message, sender=alice)
+[19:24:09.379] Sending to alice - {"sender":"alice","text":"rapid-044","type":"message"}
+[19:24:09.379] Sending to bob - {"sender":"alice","text":"rapid-044","type":"message"}
+[19:24:09.380] Sending to carol - {"sender":"alice","text":"rapid-044","type":"message"}
+[19:24:09.380] broadcast received (type=message, sender=alice)
+[19:24:09.380] Sending to alice - {"sender":"alice","text":"rapid-045","type":"message"}
+[19:24:09.380] Sending to bob - {"sender":"alice","text":"rapid-045","type":"message"}
+[19:24:09.380] Sending to carol - {"sender":"alice","text":"rapid-045","type":"message"}
+[19:24:09.380] broadcast received (type=message, sender=alice)
+[19:24:09.380] Sending to alice - {"sender":"alice","text":"rapid-046","type":"message"}
+[19:24:09.380] Sending to bob - {"sender":"alice","text":"rapid-046","type":"message"}
+[19:24:09.381] Sending to carol - {"sender":"alice","text":"rapid-046","type":"message"}
+[19:24:09.381] broadcast received (type=message, sender=alice)
+[19:24:09.381] Sending to alice - {"sender":"alice","text":"rapid-047","type":"message"}
+[19:24:09.381] Sending to bob - {"sender":"alice","text":"rapid-047","type":"message"}
+[19:24:09.381] Sending to carol - {"sender":"alice","text":"rapid-047","type":"message"}
+[19:24:09.381] broadcast received (type=message, sender=alice)
+[19:24:09.381] Sending to alice - {"sender":"alice","text":"rapid-048","type":"message"}
+[19:24:09.382] Sending to bob - {"sender":"alice","text":"rapid-048","type":"message"}
+[19:24:09.382] Sending to carol - {"sender":"alice","text":"rapid-048","type":"message"}
+[19:24:09.382] broadcast received (type=message, sender=alice)
+[19:24:09.382] Sending to alice - {"sender":"alice","text":"rapid-049","type":"message"}
+[19:24:09.382] Sending to bob - {"sender":"alice","text":"rapid-049","type":"message"}
+[19:24:09.382] Sending to carol - {"sender":"alice","text":"rapid-049","type":"message"}
+[19:24:09.383] broadcast received (type=message, sender=alice)
+[19:24:09.383] Sending to alice - {"sender":"alice","text":"rapid-050","type":"message"}
+[19:24:09.383] Sending to bob - {"sender":"alice","text":"rapid-050","type":"message"}
+[19:24:09.383] Sending to carol - {"sender":"alice","text":"rapid-050","type":"message"}
+[19:24:09.383] broadcast received (type=message, sender=alice)
+[19:24:09.383] Sending to alice - {"sender":"alice","text":"rapid-051","type":"message"}
+[19:24:09.383] Sending to bob - {"sender":"alice","text":"rapid-051","type":"message"}
+[19:24:09.384] Sending to carol - {"sender":"alice","text":"rapid-051","type":"message"}
+[19:24:09.384] broadcast received (type=message, sender=alice)
+[19:24:09.384] Sending to alice - {"sender":"alice","text":"rapid-052","type":"message"}
+[19:24:09.384] Sending to bob - {"sender":"alice","text":"rapid-052","type":"message"}
+[19:24:09.384] Sending to carol - {"sender":"alice","text":"rapid-052","type":"message"}
+[19:24:09.384] broadcast received (type=message, sender=alice)
+[19:24:09.385] Sending to alice - {"sender":"alice","text":"rapid-053","type":"message"}
+[19:24:09.385] Sending to bob - {"sender":"alice","text":"rapid-053","type":"message"}
+[19:24:09.385] Sending to carol - {"sender":"alice","text":"rapid-053","type":"message"}
+[19:24:09.385] broadcast received (type=message, sender=alice)
+[19:24:09.385] Sending to alice - {"sender":"alice","text":"rapid-054","type":"message"}
+[19:24:09.385] Sending to bob - {"sender":"alice","text":"rapid-054","type":"message"}
+[19:24:09.386] Sending to carol - {"sender":"alice","text":"rapid-054","type":"message"}
+[19:24:09.386] broadcast received (type=message, sender=alice)
+[19:24:09.386] Sending to alice - {"sender":"alice","text":"rapid-055","type":"message"}
+[19:24:09.386] Sending to bob - {"sender":"alice","text":"rapid-055","type":"message"}
+[19:24:09.386] Sending to carol - {"sender":"alice","text":"rapid-055","type":"message"}
+[19:24:09.387] broadcast received (type=message, sender=alice)
+[19:24:09.387] Sending to alice - {"sender":"alice","text":"rapid-056","type":"message"}
+[19:24:09.387] Sending to bob - {"sender":"alice","text":"rapid-056","type":"message"}
+[19:24:09.387] Sending to carol - {"sender":"alice","text":"rapid-056","type":"message"}
+[19:24:09.387] broadcast received (type=message, sender=alice)
+[19:24:09.387] Sending to alice - {"sender":"alice","text":"rapid-057","type":"message"}
+[19:24:09.388] Sending to bob - {"sender":"alice","text":"rapid-057","type":"message"}
+[19:24:09.388] Sending to carol - {"sender":"alice","text":"rapid-057","type":"message"}
+[19:24:09.388] broadcast received (type=message, sender=alice)
+[19:24:09.388] Sending to alice - {"sender":"alice","text":"rapid-058","type":"message"}
+[19:24:09.388] Sending to bob - {"sender":"alice","text":"rapid-058","type":"message"}
+[19:24:09.389] Sending to carol - {"sender":"alice","text":"rapid-058","type":"message"}
+[19:24:09.389] broadcast received (type=message, sender=alice)
+[19:24:09.389] Sending to alice - {"sender":"alice","text":"rapid-059","type":"message"}
+[19:24:09.389] Sending to bob - {"sender":"alice","text":"rapid-059","type":"message"}
+[19:24:09.389] Sending to carol - {"sender":"alice","text":"rapid-059","type":"message"}
+[19:24:09.389] broadcast received (type=message, sender=alice)
+[19:24:09.390] Sending to alice - {"sender":"alice","text":"rapid-060","type":"message"}
+[19:24:09.390] Sending to bob - {"sender":"alice","text":"rapid-060","type":"message"}
+[19:24:09.390] Sending to carol - {"sender":"alice","text":"rapid-060","type":"message"}
+[19:24:09.390] broadcast received (type=message, sender=alice)
+[19:24:09.390] Sending to alice - {"sender":"alice","text":"rapid-061","type":"message"}
+[19:24:09.390] Sending to bob - {"sender":"alice","text":"rapid-061","type":"message"}
+[19:24:09.391] Sending to carol - {"sender":"alice","text":"rapid-061","type":"message"}
+[19:24:09.391] broadcast received (type=message, sender=alice)
+[19:24:09.391] Sending to alice - {"sender":"alice","text":"rapid-062","type":"message"}
+[19:24:09.391] Sending to bob - {"sender":"alice","text":"rapid-062","type":"message"}
+[19:24:09.391] Sending to carol - {"sender":"alice","text":"rapid-062","type":"message"}
+[19:24:09.392] broadcast received (type=message, sender=alice)
+[19:24:09.392] Sending to alice - {"sender":"alice","text":"rapid-063","type":"message"}
+[19:24:09.392] Sending to bob - {"sender":"alice","text":"rapid-063","type":"message"}
+[19:24:09.392] Sending to carol - {"sender":"alice","text":"rapid-063","type":"message"}
+[19:24:09.392] broadcast received (type=message, sender=alice)
+[19:24:09.394] Sending to alice - {"sender":"alice","text":"rapid-064","type":"message"}
+[19:24:09.394] Sending to bob - {"sender":"alice","text":"rapid-064","type":"message"}
+[19:24:09.394] Sending to carol - {"sender":"alice","text":"rapid-064","type":"message"}
+[19:24:09.394] broadcast received (type=message, sender=alice)
+[19:24:09.394] Sending to alice - {"sender":"alice","text":"rapid-065","type":"message"}
+[19:24:09.394] Sending to bob - {"sender":"alice","text":"rapid-065","type":"message"}
+[19:24:09.395] Sending to carol - {"sender":"alice","text":"rapid-065","type":"message"}
+[19:24:09.395] broadcast received (type=message, sender=alice)
+[19:24:09.395] Sending to alice - {"sender":"alice","text":"rapid-066","type":"message"}
+[19:24:09.395] Sending to bob - {"sender":"alice","text":"rapid-066","type":"message"}
+[19:24:09.395] Sending to carol - {"sender":"alice","text":"rapid-066","type":"message"}
+[19:24:09.395] broadcast received (type=message, sender=alice)
+[19:24:09.396] Sending to alice - {"sender":"alice","text":"rapid-067","type":"message"}
+[19:24:09.396] Sending to bob - {"sender":"alice","text":"rapid-067","type":"message"}
+[19:24:09.396] Sending to carol - {"sender":"alice","text":"rapid-067","type":"message"}
+[19:24:09.396] broadcast received (type=message, sender=alice)
+[19:24:09.396] Sending to alice - {"sender":"alice","text":"rapid-068","type":"message"}
+[19:24:09.396] Sending to bob - {"sender":"alice","text":"rapid-068","type":"message"}
+[19:24:09.396] Sending to carol - {"sender":"alice","text":"rapid-068","type":"message"}
+[19:24:09.397] broadcast received (type=message, sender=alice)
+[19:24:09.397] Sending to alice - {"sender":"alice","text":"rapid-069","type":"message"}
+[19:24:09.397] Sending to bob - {"sender":"alice","text":"rapid-069","type":"message"}
+[19:24:09.397] Sending to carol - {"sender":"alice","text":"rapid-069","type":"message"}
+[19:24:09.397] broadcast received (type=message, sender=alice)
+[19:24:09.397] Sending to alice - {"sender":"alice","text":"rapid-070","type":"message"}
+[19:24:09.397] Sending to bob - {"sender":"alice","text":"rapid-070","type":"message"}
+[19:24:09.397] Sending to carol - {"sender":"alice","text":"rapid-070","type":"message"}
+[19:24:09.398] broadcast received (type=message, sender=alice)
+[19:24:09.398] Sending to alice - {"sender":"alice","text":"rapid-071","type":"message"}
+[19:24:09.398] Sending to bob - {"sender":"alice","text":"rapid-071","type":"message"}
+[19:24:09.398] Sending to carol - {"sender":"alice","text":"rapid-071","type":"message"}
+[19:24:09.398] broadcast received (type=message, sender=alice)
+[19:24:09.398] Sending to alice - {"sender":"alice","text":"rapid-072","type":"message"}
+[19:24:09.398] Sending to bob - {"sender":"alice","text":"rapid-072","type":"message"}
+[19:24:09.398] Sending to carol - {"sender":"alice","text":"rapid-072","type":"message"}
+[19:24:09.398] broadcast received (type=message, sender=alice)
+[19:24:09.399] Sending to alice - {"sender":"alice","text":"rapid-073","type":"message"}
+[19:24:09.399] Sending to bob - {"sender":"alice","text":"rapid-073","type":"message"}
+[19:24:09.399] Sending to carol - {"sender":"alice","text":"rapid-073","type":"message"}
+[19:24:09.399] broadcast received (type=message, sender=alice)
+[19:24:09.399] Sending to alice - {"sender":"alice","text":"rapid-074","type":"message"}
+[19:24:09.399] Sending to bob - {"sender":"alice","text":"rapid-074","type":"message"}
+[19:24:09.399] Sending to carol - {"sender":"alice","text":"rapid-074","type":"message"}
+[19:24:09.399] broadcast received (type=message, sender=alice)
+[19:24:09.399] Sending to alice - {"sender":"alice","text":"rapid-075","type":"message"}
+[19:24:09.400] Sending to bob - {"sender":"alice","text":"rapid-075","type":"message"}
+[19:24:09.400] Sending to carol - {"sender":"alice","text":"rapid-075","type":"message"}
+[19:24:09.400] broadcast received (type=message, sender=alice)
+[19:24:09.400] Sending to alice - {"sender":"alice","text":"rapid-076","type":"message"}
+[19:24:09.400] Sending to bob - {"sender":"alice","text":"rapid-076","type":"message"}
+[19:24:09.400] Sending to carol - {"sender":"alice","text":"rapid-076","type":"message"}
+[19:24:09.401] broadcast received (type=message, sender=alice)
+[19:24:09.401] Sending to alice - {"sender":"alice","text":"rapid-077","type":"message"}
+[19:24:09.401] Sending to bob - {"sender":"alice","text":"rapid-077","type":"message"}
+[19:24:09.401] Sending to carol - {"sender":"alice","text":"rapid-077","type":"message"}
+[19:24:09.401] broadcast received (type=message, sender=alice)
+[19:24:09.401] Sending to alice - {"sender":"alice","text":"rapid-078","type":"message"}
+[19:24:09.401] Sending to bob - {"sender":"alice","text":"rapid-078","type":"message"}
+[19:24:09.401] Sending to carol - {"sender":"alice","text":"rapid-078","type":"message"}
+[19:24:09.402] broadcast received (type=message, sender=alice)
+[19:24:09.402] Sending to alice - {"sender":"alice","text":"rapid-079","type":"message"}
+[19:24:09.402] Sending to bob - {"sender":"alice","text":"rapid-079","type":"message"}
+[19:24:09.402] Sending to carol - {"sender":"alice","text":"rapid-079","type":"message"}
+[19:24:09.402] broadcast received (type=message, sender=alice)
+[19:24:09.402] Sending to alice - {"sender":"alice","text":"rapid-080","type":"message"}
+[19:24:09.403] Sending to bob - {"sender":"alice","text":"rapid-080","type":"message"}
+[19:24:09.403] Sending to carol - {"sender":"alice","text":"rapid-080","type":"message"}
+[19:24:09.403] broadcast received (type=message, sender=alice)
+[19:24:09.403] Sending to alice - {"sender":"alice","text":"rapid-081","type":"message"}
+[19:24:09.403] Sending to bob - {"sender":"alice","text":"rapid-081","type":"message"}
+[19:24:09.403] Sending to carol - {"sender":"alice","text":"rapid-081","type":"message"}
+[19:24:09.404] broadcast received (type=message, sender=alice)
+[19:24:09.404] Sending to alice - {"sender":"alice","text":"rapid-082","type":"message"}
+[19:24:09.404] Sending to bob - {"sender":"alice","text":"rapid-082","type":"message"}
+[19:24:09.404] Sending to carol - {"sender":"alice","text":"rapid-082","type":"message"}
+[19:24:09.404] broadcast received (type=message, sender=alice)
+[19:24:09.404] Sending to alice - {"sender":"alice","text":"rapid-083","type":"message"}
+[19:24:09.405] Sending to bob - {"sender":"alice","text":"rapid-083","type":"message"}
+[19:24:09.405] Sending to carol - {"sender":"alice","text":"rapid-083","type":"message"}
+[19:24:09.405] broadcast received (type=message, sender=alice)
+[19:24:09.405] Sending to alice - {"sender":"alice","text":"rapid-084","type":"message"}
+[19:24:09.405] Sending to bob - {"sender":"alice","text":"rapid-084","type":"message"}
+[19:24:09.405] Sending to carol - {"sender":"alice","text":"rapid-084","type":"message"}
+[19:24:09.405] broadcast received (type=message, sender=alice)
+[19:24:09.405] Sending to alice - {"sender":"alice","text":"rapid-085","type":"message"}
+[19:24:09.405] Sending to bob - {"sender":"alice","text":"rapid-085","type":"message"}
+[19:24:09.407] Sending to carol - {"sender":"alice","text":"rapid-085","type":"message"}
+[19:24:09.407] broadcast received (type=message, sender=alice)
+[19:24:09.407] Sending to alice - {"sender":"alice","text":"rapid-086","type":"message"}
+[19:24:09.407] Sending to bob - {"sender":"alice","text":"rapid-086","type":"message"}
+[19:24:09.407] Sending to carol - {"sender":"alice","text":"rapid-086","type":"message"}
+[19:24:09.408] broadcast received (type=message, sender=alice)
+[19:24:09.408] Sending to alice - {"sender":"alice","text":"rapid-087","type":"message"}
+[19:24:09.408] Sending to bob - {"sender":"alice","text":"rapid-087","type":"message"}
+[19:24:09.408] Sending to carol - {"sender":"alice","text":"rapid-087","type":"message"}
+[19:24:09.408] broadcast received (type=message, sender=alice)
+[19:24:09.408] Sending to alice - {"sender":"alice","text":"rapid-088","type":"message"}
+[19:24:09.409] Sending to bob - {"sender":"alice","text":"rapid-088","type":"message"}
+[19:24:09.409] Sending to carol - {"sender":"alice","text":"rapid-088","type":"message"}
+[19:24:09.409] broadcast received (type=message, sender=alice)
+[19:24:09.409] Sending to alice - {"sender":"alice","text":"rapid-089","type":"message"}
+[19:24:09.409] Sending to bob - {"sender":"alice","text":"rapid-089","type":"message"}
+[19:24:09.410] Sending to carol - {"sender":"alice","text":"rapid-089","type":"message"}
+[19:24:09.410] broadcast received (type=message, sender=alice)
+[19:24:09.410] Sending to alice - {"sender":"alice","text":"rapid-090","type":"message"}
+[19:24:09.410] Sending to bob - {"sender":"alice","text":"rapid-090","type":"message"}
+[19:24:09.410] Sending to carol - {"sender":"alice","text":"rapid-090","type":"message"}
+[19:24:09.410] broadcast received (type=message, sender=alice)
+[19:24:09.410] Sending to alice - {"sender":"alice","text":"rapid-091","type":"message"}
+[19:24:09.411] Sending to bob - {"sender":"alice","text":"rapid-091","type":"message"}
+[19:24:09.411] Sending to carol - {"sender":"alice","text":"rapid-091","type":"message"}
+[19:24:09.411] broadcast received (type=message, sender=alice)
+[19:24:09.411] Sending to alice - {"sender":"alice","text":"rapid-092","type":"message"}
+[19:24:09.411] Sending to bob - {"sender":"alice","text":"rapid-092","type":"message"}
+[19:24:09.411] Sending to carol - {"sender":"alice","text":"rapid-092","type":"message"}
+[19:24:09.412] broadcast received (type=message, sender=alice)
+[19:24:09.412] Sending to alice - {"sender":"alice","text":"rapid-093","type":"message"}
+[19:24:09.412] Sending to bob - {"sender":"alice","text":"rapid-093","type":"message"}
+[19:24:09.412] Sending to carol - {"sender":"alice","text":"rapid-093","type":"message"}
+[19:24:09.412] broadcast received (type=message, sender=alice)
+[19:24:09.412] Sending to alice - {"sender":"alice","text":"rapid-094","type":"message"}
+[19:24:09.413] Sending to bob - {"sender":"alice","text":"rapid-094","type":"message"}
+[19:24:09.413] Sending to carol - {"sender":"alice","text":"rapid-094","type":"message"}
+[19:24:09.413] broadcast received (type=message, sender=alice)
+[19:24:09.413] Sending to alice - {"sender":"alice","text":"rapid-095","type":"message"}
+[19:24:09.413] Sending to bob - {"sender":"alice","text":"rapid-095","type":"message"}
+[19:24:09.414] Sending to carol - {"sender":"alice","text":"rapid-095","type":"message"}
+[19:24:09.414] broadcast received (type=message, sender=alice)
+[19:24:09.414] Sending to alice - {"sender":"alice","text":"rapid-096","type":"message"}
+[19:24:09.414] Sending to bob - {"sender":"alice","text":"rapid-096","type":"message"}
+[19:24:09.414] Sending to carol - {"sender":"alice","text":"rapid-096","type":"message"}
+[19:24:09.415] broadcast received (type=message, sender=alice)
+[19:24:09.415] Sending to alice - {"sender":"alice","text":"rapid-097","type":"message"}
+[19:24:09.415] Sending to bob - {"sender":"alice","text":"rapid-097","type":"message"}
+[19:24:09.415] Sending to carol - {"sender":"alice","text":"rapid-097","type":"message"}
+[19:24:09.415] broadcast received (type=message, sender=alice)
+[19:24:09.416] Sending to alice - {"sender":"alice","text":"rapid-098","type":"message"}
+[19:24:09.416] Sending to bob - {"sender":"alice","text":"rapid-098","type":"message"}
+[19:24:09.416] Sending to carol - {"sender":"alice","text":"rapid-098","type":"message"}
+[19:24:09.416] broadcast received (type=message, sender=alice)
+[19:24:09.416] Sending to alice - {"sender":"alice","text":"rapid-099","type":"message"}
+[19:24:09.416] Sending to bob - {"sender":"alice","text":"rapid-099","type":"message"}
+[19:24:09.416] Sending to carol - {"sender":"alice","text":"rapid-099","type":"message"}
+[19:24:11.874] [carol] JSON received {"type": "logout"}
+[19:24:11.874] 用户 carol 主动退出（会话 #4）
+[19:24:11.905] 用户 carol 已退出（主动退出），在线用户：alice, bob
+[19:24:11.906] broadcast received (type=userlist)
+[19:24:11.906] Sending to alice - {"type":"userlist","userlist":["alice","bob"]}
+[19:24:11.906] Sending to bob - {"type":"userlist","userlist":["alice","bob"]}
+[19:24:12.139] 新的用户连接上了（会话 #5）
+[19:24:12.143] [会话 #5] JSON received {"type": "login", "username": "frank"}
+[19:24:12.143] 用户 frank 登录成功（会话 #5）
+[19:24:12.143] broadcast received (type=newuser, username=frank)
+[19:24:12.144] Sending to alice - {"type":"newuser","username":"frank"}
+[19:24:12.144] Sending to bob - {"type":"newuser","username":"frank"}
+[19:24:12.144] broadcast received (type=userlist)
+[19:24:12.144] Sending to alice - {"type":"userlist","userlist":["alice","bob","frank"]}
+[19:24:12.144] Sending to bob - {"type":"userlist","userlist":["alice","bob","frank"]}
+[19:24:12.144] Sending to frank - {"type":"userlist","userlist":["alice","bob","frank"]}
+[19:24:12.496] 用户 frank 已退出（连接已断开（The remote host closed the connection）），在线用户：alice, bob
+[19:24:12.497] broadcast received (type=userlist)
+[19:24:12.497] Sending to alice - {"type":"userlist","userlist":["alice","bob"]}
+[19:24:12.497] Sending to bob - {"type":"userlist","userlist":["alice","bob"]}
+[19:24:12.729] [alice] JSON received {"type": "message", "text": "异常断开后仍然可用"}
+[19:24:12.730] broadcast received (type=message, sender=alice)
+[19:24:12.730] Sending to alice - {"sender":"alice","text":"异常断开后仍然可用","type":"message"}
+[19:24:12.730] Sending to bob - {"sender":"alice","text":"异常断开后仍然可用","type":"message"}
+[19:24:12.979] 新的用户连接上了（会话 #6）
+[19:24:12.983] [会话 #6] JSON received {"type": "login", "username": "alice"}
+[19:24:12.984] [会话 #6] 登录失败：昵称 alice 已被占用
+[19:24:12.984] Sending to 会话 #6 - {"message":"昵称“alice”已被占用，请更换昵称","type":"error"}
+[19:24:13.119] [会话 #6] JSON received {"type": "login", "username": "dave"}
+[19:24:13.122] 用户 dave 登录成功（会话 #6）
+[19:24:13.122] broadcast received (type=newuser, username=dave)
+[19:24:13.124] Sending to alice - {"type":"newuser","username":"dave"}
+[19:24:13.124] Sending to bob - {"type":"newuser","username":"dave"}
+[19:24:13.124] broadcast received (type=userlist)
+[19:24:13.124] Sending to alice - {"type":"userlist","userlist":["alice","bob","dave"]}
+[19:24:13.124] Sending to bob - {"type":"userlist","userlist":["alice","bob","dave"]}
+[19:24:13.124] Sending to dave - {"type":"userlist","userlist":["alice","bob","dave"]}
+[19:24:13.478] [dave] JSON received {"type": "logout"}
+[19:24:13.478] 用户 dave 已退出（连接已断开（The remote host closed the connection）），在线用户：alice, bob
+[19:24:13.479] broadcast received (type=userlist)
+[19:24:13.479] Sending to alice - {"type":"userlist","userlist":["alice","bob"]}
+[19:24:13.479] Sending to bob - {"type":"userlist","userlist":["alice","bob"]}
+[19:24:13.728] [alice] JSON received this is not json
+[19:24:13.728] [会话 #2] JSON 解析失败：illegal value
+[19:24:13.728] Sending to alice - {"message":"JSON 解析失败：illegal value","type":"error"}
+[19:24:13.868] [alice] JSON received {"type": "message", "text": "非法 JSON 之后仍可聊天"}
+[19:24:13.868] broadcast received (type=message, sender=alice)
+[19:24:13.868] Sending to alice - {"sender":"alice","text":"非法 JSON 之后仍可聊天","type":"message"}
+[19:24:13.869] Sending to bob - {"sender":"alice","text":"非法 JSON 之后仍可聊天","type":"message"}
+[19:24:14.105] 正在停止服务器...
+[19:24:14.136] 服务器已停止
+[19:24:14.776] 日志文件：E:\FishWorkspace\qt\zuoye4\chatroom\logs\test_server.log
+[19:24:15.314] 服务器已启动，正在监听端口 60767
+[19:24:15.315] 等待客户端连接...
+[19:24:15.536] 新的用户连接上了（会话 #1）
+[19:24:15.536] 新的用户连接上了（会话 #2）
+[19:24:15.538] [会话 #2] JSON received {"type": "login", "username": "grace"}
+[19:24:15.538] 会话 #1 已结束（连接已断开（The remote host closed the connection））
+[19:24:15.540] 用户 grace 登录成功（会话 #2）
+[19:24:15.540] broadcast received (type=newuser, username=grace)
+[19:24:15.540] broadcast received (type=userlist)
+[19:24:15.540] Sending to grace - {"type":"userlist","userlist":["grace"]}
+[19:24:15.682] [grace] JSON received {"type": "message", "text": "服务器重启后我又来了"}
+[19:24:15.682] broadcast received (type=message, sender=grace)
+[19:24:15.682] Sending to grace - {"sender":"grace","text":"服务器重启后我又来了","type":"message"}
+[19:24:15.821] 正在停止服务器...
+[19:24:15.837] 服务器已停止
