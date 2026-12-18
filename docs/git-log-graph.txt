@@ -1,4 +1,5 @@
-* 420b46d (HEAD -> main, origin/main) docs: 记录 GitHub 仓库与推送说明
+* 628def9 (HEAD -> main, origin/main) docs: 归档 Git 提交记录与提交图
+* 420b46d docs: 记录 GitHub 仓库与推送说明
 * f4e4a46 tools: 增加 Git 提交记录导出与渲染脚本
 * a4dab72 docs: 补充真实运行截图、测试记录、AI 辅助说明与视频录制脚本
 * 7c48967 test: 增加 3 客户端、私聊、快速发送与断线异常自动化测试
