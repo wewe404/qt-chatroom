@@ -1,0 +1,50 @@
+[19:23:03.820] 日志文件：E:\FishWorkspace\qt\zuoye4\chatroom\logs\gui_server.log
+[19:23:04.353] 服务器已启动，正在监听端口 1234
+[19:23:04.354] 等待客户端连接...
+[19:23:04.401] 新的用户连接上了（会话 #1）
+[19:23:04.403] 会话 #1 已结束（连接已断开（The remote host closed the connection））
+[19:23:06.392] 新的用户连接上了（会话 #2）
+[19:23:06.409] 新的用户连接上了（会话 #3）
+[19:23:06.416] [会话 #2] JSON received {"type":"login","username":"wliu"}
+[19:23:06.418] 用户 wliu 登录成功（会话 #2）
+[19:23:06.418] broadcast received (type=newuser, username=wliu)
+[19:23:06.418] broadcast received (type=userlist)
+[19:23:06.418] Sending to wliu - {"type":"userlist","userlist":["wliu"]}
+[19:23:06.431] [会话 #3] JSON received {"type":"login","username":"wliu1"}
+[19:23:06.432] 用户 wliu1 登录成功（会话 #3）
+[19:23:06.432] broadcast received (type=newuser, username=wliu1)
+[19:23:06.432] Sending to wliu - {"type":"newuser","username":"wliu1"}
+[19:23:06.432] broadcast received (type=userlist)
+[19:23:06.432] Sending to wliu - {"type":"userlist","userlist":["wliu","wliu1"]}
+[19:23:06.433] Sending to wliu1 - {"type":"userlist","userlist":["wliu","wliu1"]}
+[19:23:06.436] 新的用户连接上了（会话 #4）
+[19:23:06.462] [会话 #4] JSON received {"type":"login","username":"wliu2"}
+[19:23:06.463] 用户 wliu2 登录成功（会话 #4）
+[19:23:06.463] broadcast received (type=newuser, username=wliu2)
+[19:23:06.463] Sending to wliu - {"type":"newuser","username":"wliu2"}
+[19:23:06.463] Sending to wliu1 - {"type":"newuser","username":"wliu2"}
+[19:23:06.463] broadcast received (type=userlist)
+[19:23:06.463] Sending to wliu - {"type":"userlist","userlist":["wliu","wliu1","wliu2"]}
+[19:23:06.464] Sending to wliu1 - {"type":"userlist","userlist":["wliu","wliu1","wliu2"]}
+[19:23:06.464] Sending to wliu2 - {"type":"userlist","userlist":["wliu","wliu1","wliu2"]}
+[19:23:10.438] [wliu] JSON received {"text":"大家好，我是 wliu","type":"message"}
+[19:23:10.438] broadcast received (type=message, sender=wliu)
+[19:23:10.439] Sending to wliu - {"sender":"wliu","text":"大家好，我是 wliu","type":"message"}
+[19:23:10.439] Sending to wliu1 - {"sender":"wliu","text":"大家好，我是 wliu","type":"message"}
+[19:23:10.439] Sending to wliu2 - {"sender":"wliu","text":"大家好，我是 wliu","type":"message"}
+[19:23:10.456] [wliu1] JSON received {"text":"你好，wliu","type":"message"}
+[19:23:10.459] broadcast received (type=message, sender=wliu1)
+[19:23:10.459] Sending to wliu - {"sender":"wliu1","text":"你好，wliu","type":"message"}
+[19:23:10.459] Sending to wliu1 - {"sender":"wliu1","text":"你好，wliu","type":"message"}
+[19:23:10.460] Sending to wliu2 - {"sender":"wliu1","text":"你好，wliu","type":"message"}
+[19:23:10.488] [wliu2] JSON received {"text":"我是 wliu2，我也来了","type":"message"}
+[19:23:10.488] broadcast received (type=message, sender=wliu2)
+[19:23:10.488] Sending to wliu - {"sender":"wliu2","text":"我是 wliu2，我也来了","type":"message"}
+[19:23:10.489] Sending to wliu1 - {"sender":"wliu2","text":"我是 wliu2，我也来了","type":"message"}
+[19:23:10.489] Sending to wliu2 - {"sender":"wliu2","text":"我是 wliu2，我也来了","type":"message"}
+[19:23:13.745] 用户 wliu2 已退出（连接已断开（The remote host closed the connection）），在线用户：wliu, wliu1
+[19:23:13.745] broadcast received (type=userlist)
+[19:23:13.745] Sending to wliu - {"type":"userlist","userlist":["wliu","wliu1"]}
+[19:23:13.746] Sending to wliu1 - {"type":"userlist","userlist":["wliu","wliu1"]}
+[19:23:15.724] 正在停止服务器...
+[19:23:15.751] 服务器已停止

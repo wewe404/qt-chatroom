@@ -1,0 +1,29 @@
+[19:23:18.398] 日志文件：E:\FishWorkspace\qt\zuoye4\chatroom\logs\gui_private.log
+[19:23:18.941] 服务器已启动，正在监听端口 1234
+[19:23:18.941] 等待客户端连接...
+[19:23:18.970] 新的用户连接上了（会话 #1）
+[19:23:18.993] 会话 #1 已结束（连接已断开（The remote host closed the connection））
+[19:23:20.514] 新的用户连接上了（会话 #2）
+[19:23:20.528] [会话 #2] JSON received {"type":"login","username":"wliu"}
+[19:23:20.531] 新的用户连接上了（会话 #3）
+[19:23:20.532] 用户 wliu 登录成功（会话 #2）
+[19:23:20.532] broadcast received (type=newuser, username=wliu)
+[19:23:20.532] broadcast received (type=userlist)
+[19:23:20.532] Sending to wliu - {"type":"userlist","userlist":["wliu"]}
+[19:23:20.544] [会话 #3] JSON received {"type":"login","username":"wliu1"}
+[19:23:20.544] 用户 wliu1 登录成功（会话 #3）
+[19:23:20.545] broadcast received (type=newuser, username=wliu1)
+[19:23:20.545] Sending to wliu - {"type":"newuser","username":"wliu1"}
+[19:23:20.545] broadcast received (type=userlist)
+[19:23:20.545] Sending to wliu - {"type":"userlist","userlist":["wliu","wliu1"]}
+[19:23:20.545] Sending to wliu1 - {"type":"userlist","userlist":["wliu","wliu1"]}
+[19:23:24.558] [wliu] JSON received {"receiver":"wliu1","text":"这是一条私聊消息","type":"private"}
+[19:23:24.558] private message received：wliu -> wliu1
+[19:23:24.560] Sending to wliu1 - {"receiver":"wliu1","sender":"wliu","text":"这是一条私聊消息","type":"private"}
+[19:23:24.560] Sending to wliu - {"receiver":"wliu1","sender":"wliu","text":"这是一条私聊消息","type":"private"}
+[19:23:24.590] [wliu1] JSON received {"text":"收到私聊了","type":"message"}
+[19:23:24.590] broadcast received (type=message, sender=wliu1)
+[19:23:24.590] Sending to wliu - {"sender":"wliu1","text":"收到私聊了","type":"message"}
+[19:23:24.590] Sending to wliu1 - {"sender":"wliu1","text":"收到私聊了","type":"message"}
+[19:23:27.089] 正在停止服务器...
+[19:23:27.119] 服务器已停止
