@@ -1,0 +1,150 @@
+================================================================
+实验4（Qt 多线程聊天室）Git 提交记录
+================================================================
+
+【总览】
+仓库路径：E:\FishWorkspace\qt\zuoye4\chatroom
+远程仓库：https://github.com/wewe404/qt-chatroom.git
+当前分支：main
+生成时间：2026-12-18 19:26:16
+提交总数：7
+最新提交：420b46d  docs: 记录 GitHub 仓库与推送说明
+
+【一、提交图：git log --graph --oneline --decorate --all】
+* 420b46d (HEAD -> main, origin/main) docs: 记录 GitHub 仓库与推送说明
+* f4e4a46 tools: 增加 Git 提交记录导出与渲染脚本
+* a4dab72 docs: 补充真实运行截图、测试记录、AI 辅助说明与视频录制脚本
+* 7c48967 test: 增加 3 客户端、私聊、快速发送与断线异常自动化测试
+* 1006546 feat(client): 实现登录聊天界面、JSON 处理与私聊
+* 44bafd1 feat(server): 实现会话线程、线程池 JSON 解析、广播与日志
+* 4959009 chore: 初始化 subdirs 工程、共享协议与构建入口
+
+【二、提交明细（按时间正序；包含每个提交的文件变更）】
+=== 4959009 | 2026-12-18 19:25:53 +0800 | wewe404 <3510203260@qq.com> | chore: 初始化 subdirs 工程、共享协议与构建入口
+
+
+-- 文件变更 --
+A	.gitignore
+A	chatclient/chatclient.pro
+A	chatroom.pro
+A	chatserver/chatserver.pro
+A	common/protocol.h
+A	tools/build.sh
+
+=== 44bafd1 | 2026-12-18 19:25:53 +0800 | wewe404 <3510203260@qq.com> | feat(server): 实现会话线程、线程池 JSON 解析、广播与日志
+
+
+-- 文件变更 --
+A	chatserver/chatserver.cpp
+A	chatserver/chatserver.h
+A	chatserver/clientsession.cpp
+A	chatserver/clientsession.h
+A	chatserver/main.cpp
+A	chatserver/messagetask.cpp
+A	chatserver/messagetask.h
+A	chatserver/serverwindow.cpp
+A	chatserver/serverwindow.h
+
+=== 1006546 | 2026-12-18 19:25:53 +0800 | wewe404 <3510203260@qq.com> | feat(client): 实现登录聊天界面、JSON 处理与私聊
+
+
+-- 文件变更 --
+A	chatclient/chatclient.cpp
+A	chatclient/chatclient.h
+A	chatclient/clientwindow.cpp
+A	chatclient/clientwindow.h
+A	chatclient/main.cpp
+
+=== 7c48967 | 2026-12-18 19:25:54 +0800 | wewe404 <3510203260@qq.com> | test: 增加 3 客户端、私聊、快速发送与断线异常自动化测试
+
+
+-- 文件变更 --
+A	docs/test-results.json
+A	logs/test_server.log
+A	tools/test_chat.py
+
+=== a4dab72 | 2026-12-18 19:25:54 +0800 | wewe404 <3510203260@qq.com> | docs: 补充真实运行截图、测试记录、AI 辅助说明与视频录制脚本
+
+
+-- 文件变更 --
+A	README.md
+A	docs/ai-assist.md
+A	docs/test-report.md
+A	docs/测试视频录制脚本.md
+A	logs/gui_private.log
+A	logs/gui_server.log
+A	screens/s01_client_login.png
+A	screens/s02_server_started.png
+A	screens/s03_three_clients_online.png
+A	screens/s03a_client_wliu.png
+A	screens/s03b_client_wliu1.png
+A	screens/s03c_client_wliu2.png
+A	screens/s04_server_log_after_messages.png
+A	screens/s05_after_client_exit.png
+A	screens/s06_server_log_client_exit.png
+A	screens/s07_server_stopped_client.png
+A	screens/s08_private_sender.png
+A	screens/s09_private_receiver.png
+A	screens/s10_server_log_private.png
+A	screens/s11_connection_refused.png
+A	screens/s12_server_idle.png
+A	tools/run_client.bat
+A	tools/run_server.bat
+A	tools/screenshot_gui.py
+
+=== f4e4a46 | 2026-12-18 19:25:54 +0800 | wewe404 <3510203260@qq.com> | tools: 增加 Git 提交记录导出与渲染脚本
+
+
+-- 文件变更 --
+A	tools/export_git_log.py
+
+=== 420b46d | 2026-12-18 19:26:07 +0800 | wewe404 <3510203260@qq.com> | docs: 记录 GitHub 仓库与推送说明
+
+
+-- 文件变更 --
+A	docs/git-push.md
+
+【三、统计】
+1. 按提交类型统计：
+   chore    1
+   feat     2
+   test     1
+   tools    1
+   docs     2
+2. 按作者统计：
+   wewe404          7
+3. 被修改最多的文件（提交次数）：
+    1  docs/git-push.md
+    1  tools/export_git_log.py
+    1  README.md
+    1  docs/ai-assist.md
+    1  docs/test-report.md
+    1  docs/测试视频录制脚本.md
+    1  logs/gui_private.log
+    1  logs/gui_server.log
+    1  screens/s01_client_login.png
+    1  screens/s02_server_started.png
+    1  screens/s03_three_clients_online.png
+    1  screens/s03a_client_wliu.png
+    1  screens/s03b_client_wliu1.png
+    1  screens/s03c_client_wliu2.png
+    1  screens/s04_server_log_after_messages.png
+    1  screens/s05_after_client_exit.png
+    1  screens/s06_server_log_client_exit.png
+    1  screens/s07_server_stopped_client.png
+    1  screens/s08_private_sender.png
+    1  screens/s09_private_receiver.png
+
+【四、提交清单（按时间正序）】
+4959009  2026-12-18  chore: 初始化 subdirs 工程、共享协议与构建入口
+44bafd1  2026-12-18  feat(server): 实现会话线程、线程池 JSON 解析、广播与日志
+1006546  2026-12-18  feat(client): 实现登录聊天界面、JSON 处理与私聊
+7c48967  2026-12-18  test: 增加 3 客户端、私聊、快速发送与断线异常自动化测试
+a4dab72  2026-12-18  docs: 补充真实运行截图、测试记录、AI 辅助说明与视频录制脚本
+f4e4a46  2026-12-18  tools: 增加 Git 提交记录导出与渲染脚本
+420b46d  2026-12-18  docs: 记录 GitHub 仓库与推送说明
+
+【说明】
+- 本文件由 tools/export_git_log.py 运行 git log 自动生成，未手工修改日志内容。
+- 提交图在 screens/git_log.png 中渲染；该图由日志文本渲染得到，不是界面截图。
+- docs/test-report.md 记录协议级测试（10/10）与 GUI 实测；原始日志在 logs/。
